@@ -1,0 +1,6 @@
+name: "SmartWings Matter Levitate TDBU"
+packageKey: "matter-tdbu-window-covering"
+permissions:
+  matter: {}
+description: "SmartWings Matter Levitate TDBU Driver"
+vendorSupportInformation: "https://support.smartthings.com"
